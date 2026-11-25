@@ -1,0 +1,337 @@
+MOSS — San Francisco shopping links
+Updated 15 November 2026. No purchases made.
+Amazon list: https://www.amazon.com/hz/wishlist/ls/32RXSC6NOBVYF
+15 active products confirmed; 3 selected products still to add. List incomplete.
+Only four M4 tensioner washers are required. No USB hub in the base BOM.
+Prices are per vendor unit/pack, before shipping and tax; review workbook flags before ordering.
+
+=== BOM ===
+B01 Adafruit QT Py ESP32-S3, 8 MB flash/no PSRAM, ref.5426
+Required: 1 | Buy: 1 board | Product identified
+https://www.adafruit.com/product/5426
+
+B02 Adafruit Terminal Block BFF, ref.6495
+Required: 1 | Buy: 1 BFF | Product identified
+https://www.adafruit.com/product/6495
+
+B03 Adafruit INA219 STEMMA QT, ref.904
+Required: 1 | Buy: 1 board | Product identified
+https://www.adafruit.com/product/904
+
+B04 STEMMA QT cable, 300 mm, Adafruit 5384
+Required: 1 | Buy: 1 cable | Product identified
+https://www.adafruit.com/product/5384
+
+B05 Cytron MDD10A Rev2 dual motor driver
+Required: 1 | Buy: 1 driver | Amazon listing found
+https://www.amazon.com/dp/B07CW34YRB
+
+B06 Waveshare Bus Servo Adapter A
+Required: 1 | Buy: 1 adapter | Amazon listing found
+https://www.amazon.com/dp/B0CTMM4LWK
+
+B07 MAX98357A amplifier module
+Required: 1 | Buy: 1 amplifier | Mounting check
+https://www.adafruit.com/product/3006
+
+B08 Speaker, 3 W, 4 ohm
+Required: 1 | Buy: 1 speaker | Mounting check
+https://www.adafruit.com/product/4445
+
+B09 Acoustic splash membrane and compatible adhesive
+Required: 1 | Buy: 1 cut-to-size patch | Supplier confirmation
+https://www.szmigeer.com/products/fsm-710-eptfe-self-adhesive-vent-patch-for-outdoor-speakers/
+
+B10 JGB37-520, 12 V, 90:1, 110 rpm, Hall encoder, 6 mm D-shaft
+Required: 2 | Buy: 2 motors | Supplier found; Amazon check pending
+https://abra-electronics.com/electromechanical/motors/gear-motors/metal-gearmotors/jgb37-520-series/jgb37-520-12v110-e-12v-110rpm-jgb37-520-high-torque-class-geared-motor-with-encoderand-wires.html
+
+B11 625 bearing
+Required: 12 | Buy: 1 pack of 20; use 12 | Pack selected; lower-count price comparison pending
+https://www.amazon.com/dp/B0DHG3SJZC
+
+B12 608 bearing
+Required: 4 | Buy: 1 pack of 20; use 4 | Pack selected; lower-count price comparison pending
+https://www.amazon.com/dp/B09PKD8QZZ
+
+B13 626 bearing
+Required: 4 | Buy: 1 pack of 10; use 4 | Pack selected; lower-count price comparison pending
+https://www.amazon.com/dp/B0CR8ZGJGF
+
+B14 LK05 — shaft collar, 5 mm bore, Ø10 × 5 mm
+Required: 12 | Buy: 1 pack of 14; use 12 | Amazon offer observed
+https://www.amazon.com/dp/B0FJF6MP28
+
+B15 LK06 — shaft collar, 6 mm bore, Ø11 × 5 mm
+Required: 2 | Buy: 1 pack of 14; use 2 | Pack selected; lower-count price comparison pending
+https://www.amazon.com/dp/B0FJF2MYLP
+
+B16 LK08 — shaft collar, 8 mm bore, Ø16 × 8 mm
+Required: 4 | Buy: 1 pack of 4 | Amazon offer observed
+https://www.amazon.com/dp/B0GKPXD3Z5
+
+B17 Smooth steel axle, 5 ×70 mm finished length
+Required: 6 | Buy: 1 pack of 2 x 300 mm rods | Amazon offer observed
+https://www.amazon.com/dp/B0F32WGBKH
+
+B18 Smooth steel axle, 6 ×77 mm finished length
+Required: 2 | Buy: 1 pack of 2 x 250 mm rods | Pack selected; lower-count price comparison pending
+https://www.amazon.com/dp/B0D1P2XDR8
+
+B19 Smooth steel axle, 8 ×87 mm finished length
+Required: 2 | Buy: 1 pack of 2 x 200 mm rods | Pack selected; lower-count price comparison pending
+https://www.amazon.com/dp/B0D1P42QD5
+
+B20 Rigid motor-to-shaft coupling, 6 mm bores
+Required: 2 | Buy: 2 couplers | Mounting check
+https://www.servocity.com/6mm-to-6mm-clamping-shaft-coupler/
+
+B21 HEX12 metal wheel hub, 6 mm bore, 18 mm length
+Required: 2 | Buy: 2 hubs | Restocking
+https://www.robotshop.com/products/6mm-brass-hex-mounting-hub
+
+B22 ST3215 12 V serial bus servo
+Required: 5 | Buy: 1 pack of 5 servos | Pack selected; shipping not quoted
+https://shop.wowrobo.com/products/feetech-sts3215-servo-12v-30kg-high-torque-servo-for-so-arm100?variant=48037575065817
+
+B23 CF35-12 constant-force gripper servo
+Required: 1 | Buy: 1 CF35-12 servo only | Standalone servo selected
+https://www.amazon.com/dp/B0DTH87LPY
+
+B24 3010 fan, 12 V
+Required: 2 | Buy: 2 fans | Supplier found; Amazon check pending
+https://www.zyltech.com/new-12v-30x30x10-pwm-fan/
+
+B25 Magnet, 20 ×10 ×2 mm
+Required: 4 | Buy: 1 pack of 10; use 4 | Pack of 10; smaller pack price check
+https://www.apexmagnets.com/20mm-x-10mm-x-2mm-block-neodymium-magnet
+
+B26 Two-part epoxy adhesive kit (resin + hardener)
+Required: 1 | Buy: 1 two-part epoxy kit | Product identified
+https://www.homedepot.com/p/205761597
+
+B27 M3 brass heat-set insert, OD4 mm, length 6 mm
+Required: 11 | Buy: 11 inserts, minimum | Fit and US shipping check
+https://mecha4makers.co.nz/product/m3-x-4mm-x-l-4mm-threaded-insert-brass-copy/
+
+B28 Factory-assembled 3S Li-ion battery, capacity flexible
+Required: 1 | Buy: 1 assembled pack; obtain dimensional/current confirmation | Supplier confirmation
+https://energy.eementor.co/products/12v-5ah-lithium-battery-pack-3s2p-samsung-25r?variant=67775062868011
+
+B29 12.6 V CC/CV charger for the selected 3S pack
+Required: 1 | Buy: Prefer the charger matched by the battery supplier | Depends on battery
+https://power.tenergy.com/tenergy-11-1v-3s-li-ion-lipo-battery-pack-smart-charger-output-12-6v-2a/
+
+B30 Emergency stop LA16-11ZS/A, 16 mm
+Required: 1 | Buy: 1 switch | Supplier found; Amazon check pending
+https://www.apiele.com/products/16mm-red-mushroom-emergency-stop-switch-la36
+
+B31 Round rocker switch, 20 mm hole, LED, 20 A at 12 V DC
+Required: 1 | Buy: 1 switch only | Single switch selected; shipping extra
+https://www.nilight.com/products/1pc-round-rocker-switch-with-shell-12v-24v-20a-green-led-toggle-swtich-with-16awg-wires-spst-3pin-2-position-for-car-truck-vehicle-boat-marine-rocker-on-off-control
+
+B32 Inline blade-fuse holder, 14 AWG
+Required: 1 | Buy: 1 holder | Product identified
+https://www.digikey.com/en/products/detail/littelfuse-commercial-vehicle-products/FHAC0001ZXJG/2518650
+
+B33 ATC blade fuse, 15 A
+Required: 1 | Buy: 1 x 15 A fuse, plus spare if desired | Product identified
+https://www.newark.com/littelfuse/0287015-pxcn/fuse-ato-32v-nylon-tin-15a-bulk/dp/81R0413
+
+B34 Amass XT30 male/female connector pair
+Required: 6 | Buy: 1 pack of 10 pairs; use 6 pairs | Manufacturer-linked Amazon offer
+https://www.amazon.com/dp/B0DZ24KDHN
+
+B35 DC099 rear charging socket, 5.5 × 2.1 mm, 11 mm mounting hole
+Required: 1 | Buy: 1 socket kit; use 1 DC099 socket | Dimension confirmation
+https://www.amazon.com/dp/B07XMKBCSP
+
+B36 Battery female charging lead, 5.5 × 2.1 mm, 18 AWG
+Required: 1 | Buy: 1 male + 1 female pair shared by B36/B38; do not duplicate | Single-pair candidate; offer not verified
+https://www.amazon.com/dp/B0DVL9NDD1
+
+B37 Regulated 5 V supply with USB-C output — Orange Pi power
+Required: 1 | Buy: 1 pack of 2; use 1 converter | Integration check
+https://www.amazon.com/dp/B0CMZWN7WS
+
+B38 DC male barrel plug, 5.5 × 2.1 mm — servo power branch
+Required: 1 | Buy: Male from the pair listed at B36 | Single-pair candidate; offer not verified
+https://www.amazon.com/dp/B0DVL9NDD1
+
+B39 Internal male charging lead, 5.5 × 2.1 mm, 18 AWG
+Required: 1 | Buy: Use the male lead supplied in the B35 DC099 kit | Included; extend cable if required
+https://www.amazon.com/dp/B07XMKBCSP
+
+B40 Wire, ferrules and heat-shrink
+Required: 1 | Buy: 1 red/black 12 AWG kit + wiring accessories | Product identified
+https://bntechgo.com/bntechgo-12-gauge-silicone-wire-kit-ultra-flexible-10-ft-black-and-red-each-color-5-ft-high-temp-200-c-600v-12-awg-silicone-wire-680-strands-of-tinned-copper-wire-stranded-wire-stranded-wire-for-model-battery/
+
+B42 GameSir Nova 2 Lite gamepad with wireless USB receiver
+Required: 1 | Buy: 1 gamepad + USB receiver | Product identified
+https://gamesir.com/products/gamesir-nova-2-lite
+
+B43 USB-C to USB-A cable, 30 cm
+Required: 2 | Buy: 2 short USB-A to USB-C data cables | Shorter cable; route check
+https://www.adafruit.com/product/4472
+
+B45 Orange Pi Zero 3W — Allwinner A733, 6 GB LPDDR5
+Required: 1 | Buy: 1 board | Amazon listing found
+https://www.amazon.com/dp/B0GXYSGZ95
+
+B46 Orbbec Gemini 2 depth camera
+Required: 1 | Buy: 1 camera | Manufacturer in stock; Amazon offer found
+https://store.orbbec.com/products/gemini-2
+
+B47 SLAMTEC RPLIDAR C1
+Required: 1 | Buy: 1 C1 development kit | Supplier found; Amazon check pending
+https://www.waveshare.com/product/modules/sensors/rplidar-c1.htm
+
+B48 Wrist USB camera for the R30 mount
+Required: 1 | Buy: 1 camera | Mounting check
+https://www.waveshare.com/product/raspberry-pi/cameras/imx335-5mp-usb-camera-b.htm
+
+B49 M2 × 6 screw, non-countersunk
+Required: 12 | Buy: 12 individual pieces | Exact quantity; combined shipping extra
+https://boltdepot.com/Product-Details?product=6363
+
+B52 M2.5 × 6 socket-head screw
+Required: 4 | Buy: 4 individual pieces | Exact quantity; combined shipping extra
+https://boltdepot.com/Product-Details?product=6370
+
+B53 M2.5 × 8 screw, non-countersunk
+Required: 4 | Buy: 4 individual pieces | Exact quantity; combined shipping extra
+https://boltdepot.com/Product-Details?product=6371
+
+B54 M2.5 × 10 low-head screw
+Required: 4 | Buy: 1 pack of 10; use 4 | Product identified
+https://www.nbk1560.com/en-US/products/specialscrew/nedzicom/spacesaving/SSH/SSH-M2.5/?SelectedLanguage=en-US
+
+B56 M3 × 6 socket-head screw
+Required: 8 | Buy: 8 individual pieces | Exact quantity; combined shipping extra
+https://boltdepot.com/Product-Details?product=6378
+
+B57 M3 × 8 socket-head screw
+Required: 16 | Buy: 16 individual pieces | Exact quantity; combined shipping extra
+https://boltdepot.com/Product-Details?product=6379
+
+B58 M3 × 10 socket-head screw
+Required: 8 | Buy: 8 individual pieces | Exact quantity; combined shipping extra
+https://boltdepot.com/Product-Details?product=6380
+
+B59 M3 × 15 socket-head screw
+Required: 22 | Buy: 22 x M3x15; choose a pack covering 22 | Product identified
+https://monsterbolts.com/products/socket-cap-b12-9-m3
+
+B60 M3 × 20 socket-head screw
+Required: 7 | Buy: 7 individual pieces | Exact quantity; combined shipping extra
+https://boltdepot.com/Product-Details?product=6383
+
+B61 M3 × 25 socket-head screw
+Required: 6 | Buy: 6 individual pieces | Exact quantity; combined shipping extra
+https://boltdepot.com/Product-Details?product=6384
+
+B62 M3 × 35 socket-head screw
+Required: 18 | Buy: 18 individual pieces | Exact quantity; combined shipping extra
+https://boltdepot.com/Product-Details?product=6386
+
+B63 M3 × 10 countersunk 90° screw, head Ø6.4 mm maximum
+Required: 10 | Buy: 1 pack of 20, shared; use 14 total | Product identified
+https://www.nbk1560.com/en-US/products/specialscrew/nedzicom/preventionbreakage/SNFXS/SNFXS-M3/SNFXS-M3-10/
+
+B64 M3 × 10 countersunk 90° screw, head Ø5.6 mm maximum
+Required: 4 | Buy: Included in the same 20-pack; use 4 | Included
+https://www.nbk1560.com/en-US/products/specialscrew/nedzicom/preventionbreakage/SNFXS/SNFXS-M3/SNFXS-M3-10/
+
+B65 M3 hex nut
+Required: 54 | Buy: 54 individual pieces | Exact quantity; combined shipping extra
+https://boltdepot.com/Product-Details?product=4773
+
+B68 M4 × 15 socket-head screw
+Required: 12 | Buy: 12 x M4x15; select covering pack | Product identified
+https://monsterbolts.com/products/socket-cap-b12-9-m4
+
+B69 M4 × 20 socket-head screw
+Required: 8 | Buy: 8 individual pieces | Exact quantity; combined shipping extra
+https://boltdepot.com/Product-Details?product=6398
+
+B70 M4 × 25 countersunk 90° screw
+Required: 4 | Buy: 4 x M4x25; select covering pack | Product identified
+https://monsterbolts.com/collections/metric-flat-head-screws/products/socket-flat-b12-9-m4
+
+B71 M4 × 35 socket-head screw
+Required: 4 | Buy: 4 individual pieces | Exact quantity; combined shipping extra
+https://boltdepot.com/Product-Details?product=6401
+
+B72 M4 × 60 socket-head screw
+Required: 4 | Buy: 4 individual pieces | Exact quantity; combined shipping extra
+https://boltdepot.com/Product-Details?product=6458
+
+B73 M4 hex nut
+Required: 36 | Buy: 36 individual pieces | Exact quantity; combined shipping extra
+https://boltdepot.com/Product-Details?product=4774
+
+B74 M4 washer, Ø9 × 0.8 mm
+Required: 4 | Buy: 4 individual washers | Exact quantity; combined shipping extra
+https://boltdepot.com/Product-Details?product=4514
+
+B75 M2 × 6 original servo screw
+Required: 20 | Buy: Included with servo / Gripper-B hardware | Factory hardware count to confirm
+https://shop.wowrobo.com/products/feetech-sts3215-servo-12v-30kg-high-torque-servo-for-so-arm100?variant=48037575065817
+
+B76 M3 × 6 original servo screw
+Required: 37 | Buy: Included with servo / Gripper-B hardware | Factory hardware count to confirm
+https://shop.wowrobo.com/products/feetech-sts3215-servo-12v-30kg-high-torque-servo-for-so-arm100?variant=48037575065817
+
+B77 M3 × 6 cross-head screw, ISO 7045
+Required: 11 | Buy: Included with servo / Gripper-B hardware | Factory hardware count to confirm
+https://www.amazon.com/dp/B0DTH87LPY
+
+B78 #1-42 × 3/16 inch Type AB screw
+Required: 6 | Buy: Included with servo / Gripper-B hardware | Factory hardware count to confirm
+https://www.amazon.com/dp/B0DTH87LPY
+
+=== Accessories ===
+ SanDisk Extreme microSDXC 128 GB, A2 / U3
+Required: 1 card | Buy: 1 card | Product identified
+https://www.sandisk.com/products/memory-cards/microsd-cards/sandisk-extreme-uhs-i-microsd-a2?sku=SDSQXH9-128G-GZ6MA
+
+ Orange Pi Zero 3W A733 active cooler
+Required: Only if absent from board package | Buy: Only if absent from board package | Conditional; avoid duplicate purchase
+https://www.amazon.com/dp/B0GY9K7P1Q
+
+ Orange Pi V0.6 printed carrier
+Required: 1 printed carrier + fixings | Buy: 1 printed carrier + fixings | Integration required
+https://github.com/metrox-eth/moss/tree/main/experiments/orange-pi-mightycam
+
+ Gemini 2 USB3 C-to-C cable
+Required: Included with camera | Buy: Included with camera | Included
+https://store.orbbec.com/products/gemini-2
+
+ Signal hook-up wire, 22 AWG stranded
+Required: 1 small multi-colour kit | Buy: 1 small multi-colour kit | Product identified
+https://www.adafruit.com/product/1311
+
+ Heat-shrink assortment
+Required: 1 kit | Buy: 1 kit | Product identified
+https://www.adafruit.com/product/4559
+
+ Ferrule assortment / crimper if not already owned
+Required: 1 small assortment of each | Buy: 1 small assortment of each | Choose kit
+https://www.iwiss.com/collections/electric
+
+=== Filaments ===
+ Polymaker Panchroma Matte PLA — Muted Blue, 1.75 mm, 1 kg
+Required: 1 | Buy: 1 | Exact colour; Amazon listing found
+https://www.amazon.com/dp/B0D7ZWN7JC
+
+ Polymaker Panchroma Matte PLA — Muted Red, 1.75 mm, 1 kg
+Required: 1 | Buy: 1 | Exact colour observed
+https://www.amazon.com/dp/B0D7ZZ2QKF
+
+ Black PETG, 1.75 mm — Polymaker option
+Required: None | Buy: None | Material specified; brand not specified
+https://shop.polymaker.com/collections/petg
+
+ SainSmart grey TPU 95A, 1.75 mm, 0.8 kg
+Required: None | Buy: None | Material specified; brand not specified
+https://www.sainsmart.com/products/all-colors-tpu-flexible-filament-1-75mm-0-8kg-1-76lb?variant=48265797652

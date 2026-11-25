@@ -4,6 +4,8 @@ One rover, using separate off-the-shelf modules. Choose one computer and one dep
 
 [Download the purchasing list as CSV](docs/build/MOSS_BOM.csv).
 
+**US sourcing:** [15 November 2026 shopping workbook, CSV and supplier links](docs/build/purchasing/us-2026-11-15/). This Orange Pi Zero 3W + Gemini 2 list is a work in progress: some offers are not the cheapest, and some packs contain more parts than one rover needs. Required quantities, pack quantities and remaining checks are documented separately.
+
 ## Control and audio
 
 | Item | Quantity | Note |
