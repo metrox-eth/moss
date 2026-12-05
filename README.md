@@ -2,16 +2,18 @@
 
 Cleaner streets, one maker at a time.
 
+MOSS is a small litter-picking rover you print and build yourself: a tracked base, a bin on top, an arm derived from the SO-101 with a parallel gripper. It is built in public, with hardware files available for noncommercial builds and improvements.
+
 > **MOSS kits are coming soon on [TNKR](https://tnkr.ai/).**
 > Skip printing and sourcing the parts yourself. **[Join the waitlist →](https://ak4khuvxkya.typeform.com/to/qaKmXNME)** to be notified when kits are available.
 
 **[Build guide](https://www.showrobotics.ai/moss/build/) · [Wiring](docs/build/WIRING.md) · [Print parts](https://www.showrobotics.ai/moss/build/#print) · [Bill of materials](BOM.md) · [Download CAD, STL & 3MF](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/MOSS_R92_Mechanical_20261109.zip) · [Software setup](Software.md)**
 
-MOSS is a small litter-picking rover you print and build yourself: a tracked base, a bin on top, an arm derived from the SO-101 with a parallel gripper. It is built in public, with hardware files available for noncommercial builds and improvements.
+![MOSS picking up a can: approach, grasp, lift, drop in the bin](media/images/moss_v05_pickup.gif)
 
-**Watch MOSS follow six spoken commands in one take.** I asked for a 90° right turn and 50 cm forward. The rover measured **89.3°** and **49.5 cm** with its LiDAR, then unfolded its arm for the last shot. Speech recognition, the DimOS agent and Serena’s voice synthesis all ran on the Jetson Orin Nano Super. [Watch the 1 min 57 s demo](https://x.com/metrox_eth/status/2129099856966721714) · [Read the commands and measurements](experiments/local-voice/)
+**Latest demo · 5 December 2026.** MOSS followed six spoken commands on its Jetson, including a right turn and a half-metre drive. [Watch the 1 min 57 s take](https://x.com/metrox_eth/status/2129099856966721714) · [Commands and measurements](experiments/local-voice/)
 
-[![Watch the voice demonstration. MOSS on its tracks with the arm unfolded in the workshop](experiments/local-voice/voice-demo.jpg)](https://x.com/metrox_eth/status/2129099856966721714)
+<a href="https://x.com/metrox_eth/status/2129099856966721714"><img src="experiments/local-voice/voice-demo.jpg" width="360" alt="Watch the voice demo with MOSS on the workshop floor"></a>
 
 **Where it stands.** The physical rover drives outdoors by gamepad and collects litter by VR teleoperation. In a supervised workshop trial it grasped and lifted a crumpled piece of paper. Autonomous outdoor collection is the next field milestone. Builders can use the released V0.6 / R92 hardware and the modular wiring guide linked above.
 
@@ -52,6 +54,10 @@ I pick up litter by hand on my walks. MOSS is the robot I want next to me doing 
 
 - 25 November 2026: **[US purchasing list published](docs/build/purchasing/us-2026-11-15/)** — the 15 November sourcing revision, with an Excel workbook, CSV and supplier links. Some offers are not the cheapest and some pack quantities exceed the needs of one rover; the remaining checks are documented.
 
+- **17 November 2026.** The [illustrated wiring guide](docs/build/WIRING.md) brings the motor driver, encoders, track stop, sensors, arm and audio together.
+- **8–9 November 2026.** Nick’s [MOSS took its first drive in Europe](https://x.com/metrox_eth/status/2119257516957978732). The R92 [electrical update](https://x.com/metrox_eth/status/2119750997216281086) revised the charging leads, rear jack, main switch and hull.
+- **2 November 2026.** We tested whether YOLO and Jev could distinguish litter from objects to leave on the ground. [Photo experiment and replay](experiments/litter-pick-or-pass/) · [November build journal](STORY.md#november-2026)
+
 - 1 November 2026: **[MOSS CORE V0.7 updated](hardware/electronics/moss-core-v0.7/)** — black 82 × 79 mm board, vertical cable headers, larger underside connector labels, a 74 × 71 mm chassis mounting pattern and a new routing layout. Orange Pi assembly clearance and the matched KiCad/BOM/Gerber package are documented. The integrated power supply, current sensing and consolidated motor harness remain. First prototype, not built or tested yet.
 
 - 30 October 2026: **[MOSS CORE V0.7 harness study](hardware/electronics/moss-core-v0.7/harness/)** — a short film, offline 3D viewer, cable routing and a hull prototype with integrated cable-tie mounts. An unbuilt packaging proposal, published for review.
@@ -67,7 +73,7 @@ I pick up litter by hand on my walks. MOSS is the robot I want next to me doing 
 - 15 October 2026: [MOSS Core V1D routed PCB draft](hardware/electronics/moss-core-v1d/): integrated audio and switched motor/servo power, published for review. Untested and not approved for fabrication. [V1C critical erratum](hardware/electronics/moss-core-v1d/V1C_CRITICAL_ERRATA.txt): do not fabricate V1C.
 - 14 October 2026: [CAD development with Codex](docs/cad-with-codex.md): more battery room, integrated audio, a slimmer hull, a P1S split-hull option and deeper track guides. Images and geometry checks; physical validation is next.
 - 3 October 2026: V0.6 makes the hardware modular, Pi or Jetson, RealSense or Gemini. Waitlist open with Tnkr.
-- 1 October 2026: V0.5, the release candidate for the open source CAD. [Earlier pickup sequence](media/images/moss_v05_pickup.gif).
+- 1 October 2026: V0.5, the release candidate for the open source CAD.
 - 26 September 2026: arm and gripper mounted on the prototype.
 - 22 September 2026: first drive.
 

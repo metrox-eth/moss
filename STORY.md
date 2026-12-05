@@ -34,9 +34,21 @@ The idea behind it is older than the robot. Years ago I printed an e-NABLE prost
 
 ## November 2026
 
+**2 November.** A detector can spot a can and a leaf. I only want MOSS to reach for one of them. I tested YOLO and Jev on outdoor photos. Of 146 labelled litter crops, Jev selected 86. It left all 73 checked non-litter crops alone. This gave me a way to test the decision before putting the arm in the loop. [Photos, scores and replay](experiments/litter-pick-or-pass/)
+
+**5 November.** I tried routing a copy of MOSS Core with Zap. The tracks came out shorter, but 29 connections were still open, so I kept the existing layout. [Side-by-side PCB review](experiments/moss-core-zap/)
+
 **8 November.** Nick got his MOSS rolling in Europe. The day before, we were talking about wheel hubs and gear ratios. Then I got to see a robot someone else had printed and assembled take its first drive. [Watch Nick’s build move](https://x.com/metrox_eth/status/2119257516957978732)
 
-**9 to 25 November.** Battery life was getting in the way of field tests. I built a 3S4P pack with twelve EVE cells, fitted a balancing BMS and changed the charging leads, rear jack and main switch. The new pack reached full charge and powered the fourth build’s smoke test. Its 20 Ah rating comes from the cells. Measuring runtime over a collection run is still on the list. I kept the rover’s separate electronics modules and put the MOSS Core board on hold. [Battery guide](hardware/power/custom-3s4p-battery/) · [Smoke-test video](https://x.com/metrox_eth/status/2125476825442971947)
+That same day I tried deformable plastic bottles in MuJoCo 4 using Dirac Robotics’ MOSS model. In the simulation the arm deployed on approach, squeezed a bottle and released it into the bin. A thin wrapper slipped out during the turn. The motion was scripted and the grip still needed calibration on the real rover. [Watch the simulation](https://x.com/metrox_eth/status/2119297457335218346)
+
+**9 November.** The thin lead on the battery’s charging jack got warm at 5 A. I switched to 18 AWG charging leads, a new rear socket and a higher-current main switch, updated the hull openings and documented the ChangFa balancing BMS. [Electrical update video](https://x.com/metrox_eth/status/2119750997216281086) · [Battery guide](hardware/power/custom-3s4p-battery/)
+
+**13–15 November.** Builders needed to see where the electronics went. I added two CAD views of the installed modules, including the Cytron MDD10A, and tidied up the parts list. Only the four track-tensioner screws need washers. The choice of USB hub depends on the onboard computer. I also worked on the US sourcing list that went on GitHub on the 25th. [Electronics mounting views](docs/build/ASSEMBLY.md#hull-electronics-and-sensors) · [US purchasing list](docs/build/purchasing/us-2026-11-15/)
+
+**16–17 November.** The custom pack finally took a full charge. I could start reprinting the hull for the new switch and charging port. The following day I published the wiring guide I’d wanted when builders first asked how to connect everything. MOSS Core went on hold while I kept building with separate modules. [Battery milestone](https://x.com/metrox_eth/status/2122368437070766185) · [Illustrated wiring guide](docs/build/WIRING.md)
+
+**25 November.** The assembled fourth build ran on the new pack. Its 20 Ah rating comes from the twelve EVE cells. A collection run is still needed to measure runtime. That evening I drove it from a VR headset for the first time. My left wrist steered the tracks and my right hand moved the arm. [Battery smoke test](https://x.com/metrox_eth/status/2125476825442971947) · [First VR drive](https://x.com/metrox_eth/status/2125558517675557044)
 
 **26 November.** With a VR controller in each hand, I drove the tracks, aimed the gripper and put a cardboard box, a piece of paper and a can into the bin. All three fit in one take. It gave me a real pickup sequence to compare later experiments against. [Watch the teleoperated run](https://x.com/metrox_eth/status/2125940119056355749)
 
