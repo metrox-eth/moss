@@ -83,7 +83,9 @@ OpenAI (Codex Physical Builds), [Dimensional](https://x.com/dimensionalos) (dimO
 
 ## Supporters
 
-People who put a spool of filament in the rover every month: [Richard Burton](https://github.com/ricburton). It goes into parts the same week. You can join them on [GitHub Sponsors](https://github.com/sponsors/metrox-eth).
+[Richard Burton](https://github.com/ricburton) started out helping us buy filament. His latest contribution means we can keep the workshop running and spend another month or two building MOSS. Thank you, Richard.
+
+You can support MOSS through [GitHub Sponsors](https://github.com/sponsors/metrox-eth).
 
 ## Simulation and autonomy, work in progress
 
