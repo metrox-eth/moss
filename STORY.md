@@ -30,6 +30,24 @@ The idea behind it is older than the robot. Years ago I printed an e-NABLE prost
 
 **3 October.** V0.6 makes the hardware modular: Pi or Jetson, RealSense or Gemini, same chassis. And the "Meet the fam" card: OpenAI (Codex Physical Builds), Dimensional, NormaCore, Tnkr, Dirac Robotics, microduck-lab. We help each other.
 
+**16 to 25 October.** I published the V0.6 / R92 build and took MOSS out on the roadside. I drove it with a gamepad over tarmac, a slope and grass, straight from the battery switch. [Released build files](https://github.com/metrox-eth/moss/releases/tag/v0.6-r92) · [First roadside drive](https://x.com/metrox_eth/status/2114238128903045532)
+
+## November 2026
+
+**8 November.** Nick got his MOSS rolling in Europe. The day before, we were talking about wheel hubs and gear ratios. Then I got to see a robot someone else had printed and assembled take its first drive. [Watch Nick’s build move](https://x.com/metrox_eth/status/2119257516957978732)
+
+**9 to 25 November.** Battery life was getting in the way of field tests. I built a 3S4P pack with twelve EVE cells, fitted a balancing BMS and changed the charging leads, rear jack and main switch. The new pack reached full charge and powered the fourth build’s smoke test. Its 20 Ah rating comes from the cells. Measuring runtime over a collection run is still on the list. I kept the rover’s separate electronics modules and put the MOSS Core board on hold. [Battery guide](hardware/power/custom-3s4p-battery/) · [Smoke-test video](https://x.com/metrox_eth/status/2125476825442971947)
+
+**26 November.** With a VR controller in each hand, I drove the tracks, aimed the gripper and put a cardboard box, a piece of paper and a can into the bin. All three fit in one take. It gave me a real pickup sequence to compare later experiments against. [Watch the teleoperated run](https://x.com/metrox_eth/status/2125940119056355749)
+
+## December 2026
+
+**1 December.** This time Astra helped MOSS aim for the middle of a crumpled piece of paper. The jaws opened, closed on the paper and lifted it. I saw the lift. The trial ended without a confirmed drop into the bin. We also had a workshop recorder for the front and wrist cameras, depth and timestamped control observations, so we could replay an approach alongside the commands. [Watch the paper lift](https://x.com/metrox_eth/status/2127731262060474734)
+
+**2 December.** MOSS appeared in the community hardware challenge in OpenAI’s *Cooking with Codex*, episode 2. The hosts recognised the arm on top of the rover. [Jump to MOSS at 5:03](https://www.youtube.com/watch?v=JlOGuapN_5k&t=303s)
+
+**5 December.** I asked MOSS to check its battery, unfold and park its arm, turn right, drive forward and unfold the arm again. Serena told me what it was about to do. All six commands ran locally on the Jetson in one take. [Watch the demo](https://x.com/metrox_eth/status/2129099856966721714) · [Read the measurements](experiments/local-voice/)
+
 ## Next
 
-The robot is being rebuilt with the V0.6 parts. The files come out after one test: a full battery emptied over 3 km on the beach, tracks still on, no bolt lost. No date. It is posted when it is real.
+Take the longer-running rover back outside, record teleoperated pickups and measure how often it can get litter all the way into the bin on its own.

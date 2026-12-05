@@ -1,6 +1,6 @@
 # MOSS Core V0.8
 
-**Next revision notes · 5 November 2026.** The [V0.7 prototype](../moss-core-v0.7/) proceeds through PCBWay review as submitted. The first milestone is simple: the board boots, MOSS drives, and the arm can pick something up. Use what happens on those first boards to decide which changes belong in V0.8.
+**December 2026 status.** Core development is on hold. These notes from 5 November collect questions for a future bench test of the [unbuilt V0.7 board](../moss-core-v0.7/). If work resumes, the first milestones are boot, drive and arm pickup. Those results would guide a V0.8 revision.
 
 | Observation on V0.7 | What to learn from the prototype |
 | --- | --- |

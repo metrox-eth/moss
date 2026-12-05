@@ -1,8 +1,8 @@
 # MOSS CORE V0.7 — Prototype
 
-This is my first custom PCB for **MOSS, the litter-picking rover**, designed with Codex and KiCad. I am publishing the editable design so people with electronics experience can help review it before the first assembled prototypes are tested.
+**Project status (December 2026).** I put the custom board and cable harness on hold. The working MOSS rover still uses separate modules. This was my first PCB design with Codex and KiCad. The files below preserve the unbuilt design for engineering review. [Wiring used on the rover](../../../docs/build/WIRING.md).
 
-**Updated 2 November 2026: component reference markings.** The matched files below describe the current layout for PCBWay engineering review. This is still the first, unbuilt prototype; hardware revision letters are reserved for fabricated boards.
+**Updated 2 November 2026: component reference markings.** The matched files below document the layout submitted for engineering review in November. This is still the first, unbuilt prototype; hardware revision letters are reserved for fabricated boards.
 
 ## What changed
 
@@ -50,7 +50,7 @@ The [harness study](https://github.com/metrox-eth/moss/tree/main/hardware/electr
 
 ## Assembly review
 
-A [focused mask/paste and BOM review](evidence/assembly_review/README.md) checked the current-sense shunts and amplifiers. Their apertures remain separate; the later legend update preserves these openings and the production CSV. A classified BOM view makes semiconductors, passives and connectors easier to inspect. Stencil and reflow-process confirmation remains with PCBWay.
+A [focused mask/paste and BOM review](evidence/assembly_review/README.md) checked the current-sense shunts and amplifiers. Their apertures remain separate; the later legend update preserves these openings and the production CSV. A classified BOM view makes semiconductors, passives and connectors easier to inspect. Stencil and reflow-process confirmation would be needed before assembly.
 
 ## Firmware and commissioning
 

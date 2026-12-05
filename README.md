@@ -9,9 +9,11 @@ Cleaner streets, one maker at a time.
 
 MOSS is a small litter-picking rover you print and build yourself: a tracked base, a bin on top, an arm derived from the SO-101 with a parallel gripper. It is built in public, with hardware files available for noncommercial builds and improvements.
 
-![MOSS picking up a can: approach, grasp, lift, drop in the bin](media/images/moss_v05_pickup.gif)
+**Watch MOSS follow six spoken commands in one take.** I asked for a 90° right turn and 50 cm forward. The rover measured **89.3°** and **49.5 cm** with its LiDAR, then unfolded its arm for the last shot. Speech recognition, the DimOS agent and Serena’s voice synthesis all ran on the Jetson Orin Nano Super. [Watch the 1 min 57 s demo](https://x.com/metrox_eth/status/2129099856966721714) · [Read the commands and measurements](experiments/local-voice/)
 
-**Where it stands.** The physical rover drives and demonstrates pick-and-drop motions. Autonomous litter picking and the full field test are not yet demonstrated. The V0.6 / R92 CAD, STL files, BOM and assembly guide are now available.
+[![Watch the voice demonstration. MOSS on its tracks with the arm unfolded in the workshop](experiments/local-voice/voice-demo.jpg)](https://x.com/metrox_eth/status/2129099856966721714)
+
+**Where it stands.** The physical rover drives outdoors by gamepad and collects litter by VR teleoperation. In a supervised workshop trial it grasped and lifted a crumpled piece of paper. Autonomous outdoor collection is the next field milestone. Builders can use the released V0.6 / R92 hardware and the modular wiring guide linked above.
 
 ## Build options
 
@@ -25,7 +27,7 @@ MOSS is a small litter-picking rover you print and build yourself: a tracked bas
 | **Option 2: mid-range budget** | Raspberry Pi 5 + Hailo AI HAT + Orbbec Gemini 2 | about $740 | **about $1,200** |
 | **Option 3: lowest budget, experimental** | Orange Pi Zero 3W (6 GB, $60) + MightyCam ($80) | about $140 | **about $600** |
 
-**Option 1 offers the most computing headroom for the autonomy software being developed.** It does not guarantee autonomous operation: autonomous litter collection has not yet been demonstrated on any of these configurations.
+**Option 1 offers the most computing headroom for the autonomy software being developed.** The six-command voice take and supervised paper lift used this Jetson configuration.
 
 The goal is to bring as much of the stack as possible to smaller, lower-cost hardware. This work involves porting, optimizing and testing features progressively, and **it will take time**. Feature support will depend on what can be ported and validated on each hardware option.
 
@@ -44,6 +46,10 @@ I pick up litter by hand on my walks. MOSS is the robot I want next to me doing 
 
 ## News
 
+- **5 December 2026.** MOSS followed six spoken commands on board, from a live battery reading to two measured track movements. [Video and run log](experiments/local-voice/)
+- **Early December.** MOSS lifted crumpled paper in a supervised workshop trial and appeared in the community hardware challenge on *Cooking with Codex*. [Paper pickup](https://x.com/metrox_eth/status/2127731262060474734) · [Watch the segment at 5:03](https://www.youtube.com/watch?v=JlOGuapN_5k&t=303s)
+- **26 November 2026.** Two VR controllers drove the rover and its arm through three pickups and drops into the bin in a single take. [Watch the teleoperation run](https://x.com/metrox_eth/status/2125940119056355749)
+
 - 25 November 2026: **[US purchasing list published](docs/build/purchasing/us-2026-11-15/)** — the 15 November sourcing revision, with an Excel workbook, CSV and supplier links. Some offers are not the cheapest and some pack quantities exceed the needs of one rover; the remaining checks are documented.
 
 - 1 November 2026: **[MOSS CORE V0.7 updated](hardware/electronics/moss-core-v0.7/)** — black 82 × 79 mm board, vertical cable headers, larger underside connector labels, a 74 × 71 mm chassis mounting pattern and a new routing layout. Orange Pi assembly clearance and the matched KiCad/BOM/Gerber package are documented. The integrated power supply, current sensing and consolidated motor harness remain. First prototype, not built or tested yet.
@@ -61,13 +67,13 @@ I pick up litter by hand on my walks. MOSS is the robot I want next to me doing 
 - 15 October 2026: [MOSS Core V1D routed PCB draft](hardware/electronics/moss-core-v1d/): integrated audio and switched motor/servo power, published for review. Untested and not approved for fabrication. [V1C critical erratum](hardware/electronics/moss-core-v1d/V1C_CRITICAL_ERRATA.txt): do not fabricate V1C.
 - 14 October 2026: [CAD development with Codex](docs/cad-with-codex.md): more battery room, integrated audio, a slimmer hull, a P1S split-hull option and deeper track guides. Images and geometry checks; physical validation is next.
 - 3 October 2026: V0.6 makes the hardware modular, Pi or Jetson, RealSense or Gemini. Waitlist open with Tnkr.
-- 1 October 2026: V0.5, the release candidate for the open source CAD.
+- 1 October 2026: V0.5, the release candidate for the open source CAD. [Earlier pickup sequence](media/images/moss_v05_pickup.gif).
 - 26 September 2026: arm and gripper mounted on the prototype.
 - 22 September 2026: first drive.
 
 ## Friends
 
-OpenAI (Codex Physical Builds), [PCBWay](https://www.pcbway.com/) (custom PCB prototyping), [Dimensional](https://x.com/dimensionalos) (dimOS), [NormaCore](https://x.com/norma_core_dev) (gripper), [Tnkr](https://x.com/tnkrdotai) (kits and guide), [Dirac Robotics](https://x.com/diracrobotics) (calibrated simulation), [microduck-lab](https://github.com/jonathanhawkins/microduck-lab) (reinforcement learning). We help each other.
+OpenAI (Codex Physical Builds), [Dimensional](https://x.com/dimensionalos) (dimOS), [NormaCore](https://x.com/norma_core_dev) (gripper), [Tnkr](https://x.com/tnkrdotai) (kits and guide), [Dirac Robotics](https://x.com/diracrobotics) (calibrated simulation), [microduck-lab](https://github.com/jonathanhawkins/microduck-lab) (reinforcement learning). We help each other. [Meet the MOSS collaborators](hardware/electronics/moss-core-v0.7/harness/media/FAMILY.jpg).
 
 ## Supporters
 

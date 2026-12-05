@@ -11,6 +11,8 @@ The [power/rearm update compatibility note](COMPATIBILITY.md) explains why this 
 - **Detachable STOP tail:** two separate NC loops through J8 and a four-way inline disconnect near the lid button.
 - **Current Core:** integrated 5 V converter, vertical battery/arm/speaker headers, two fan connectors and no external power module or fuse holder.
 
+**December 2026 status.** The custom harness and Core board are on hold. Builders of the working rover can follow the [modular wiring guide](../../../../docs/build/WIRING.md).
+
 ## Inspect and build
 
 - [Offline 3D viewer](viewer/MOSS_HARNESS_VIEWER.zip) - unzip and open the HTML in a desktop browser with WebGL.
@@ -28,6 +30,6 @@ Native PCB/schematic/contract comparison covers [76 pins on 12 connectors](evide
 
 Six full-diameter sleeve envelopes were checked against all 123 solids of the supplied Orange Pi CAD, including GPIO pins, and all four 20 mm standoffs: **zero intersection**, without trimming either end. The closest nominal Pi clearance is **1.77 mm** at J2's H03 trunk. See the [full CAD check](evidence/FULL_SLEEVE_OPI_QA.json), the separate [sampled route/context screen](evidence/CURRENT_ROUTE_CLEARANCE.json), and the [closed-cover/cooler screen](evidence/COOLER_LID_CLEARANCE.json). The latter includes all 42 complete wire paths and modeled sleeves, without endpoint exclusions: no contact with the closed cover or illustrative cooler. The real cooler shape was not supplied. H03 command loops stay below the Cytron cover roof; neither Cytron nor the cover was moved. The unchanged H03 trunk has 0.53 mm nominal clearance at the cover rib; physical wire/sleeve tolerances require first-article fitting. These are model checks, not physical-fit or electrical qualification.
 
-Retain the supplied motor pigtails and record their cavity/function map by continuity on the first article. Physical connector seating, wire/sleeve tolerances, closed-lid fit, strain relief, motor noise immunity and storage of the hub's 800 mm captive USB lead still require a fitted prototype. The old film shows the superseded 30 October layout and is not a current assembly reference. The offline bundle and static views were checked; browser interaction was not tested.
+Retain the supplied motor pigtails and record their cavity/function map by continuity on the first article. Physical connector seating, wire/sleeve tolerances, closed-lid fit, strain relief, motor noise immunity and storage of the hub's 800 mm captive USB lead still require a fitted prototype. The October film and its original end credits are an archive of that layout and the proposed supplier enquiry. The [current project credits](../../../../README.md#friends) cover the working rover. The offline bundle and static views were checked; browser interaction was not tested.
 
 See [geometry provenance](MODEL_PROVENANCE.md), [rebuild instructions](source/README.md) and [attribution/licensing](ATTRIBUTION.md). No PCB fabrication or assembly source is changed by this harness study.

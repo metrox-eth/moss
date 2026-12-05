@@ -4,6 +4,10 @@ The microcontroller drives the motors. Everything above it runs on [dimOS](https
 
 Connect the hardware first using the [illustrated wiring guide](docs/build/WIRING.md). It includes the motor-driver connections, encoders, INA219, servo adapter and audio.
 
+## Onboard voice demonstration
+
+In the six-command workshop take, Kroko transcribed speech from the wrist microphone, RAON-1 Nano selected a DimOS skill and KittenTTS 2 Nano spoke the reply in Serena’s voice. The Jetson used LiDAR and joint feedback to confirm the movements. The experiment page includes the video, measured results, an offline replay and the current availability of the live software. [Voice demo and replay](experiments/local-voice/)
+
 ## Motor firmware, ESP32-S3
 
 [`firmware/`](firmware/). Current board: Adafruit QT Py ESP32-S3 on its screw-terminal carrier, firmware `firmware/MOSS_QTPY_MDD3A/` (native USB; one build for the Cytron MDD3A, one for the MDD10A). The DevKitC snapshot `firmware/MOSS_ESP32S3/` is the V0.3 bench firmware, kept as history. Newline-terminated commands over USB serial at 115200 baud:
@@ -66,6 +70,8 @@ On a computer where dimOS sits on wheels built for that board, install this pack
 dimOS's bus (LCM) needs multicast on the loopback interface, a `224.0.0.0/4` route on it, and 64 MB socket buffers (`net.core.rmem_max`, `net.core.rmem_default`). None of it survives a reboot. dimOS checks them at each launch and sets what is missing with sudo, so either the robot's user has passwordless sudo, or `tools/lcm-loopback.service` applies them at boot (install line in [docs/cockpit.md](docs/cockpit.md#the-cockpit-as-a-service)). Without either, a launch stops on a `CalledProcessError` from `sudo ip ...`.
 
 ### Speaker on the Jetson's I2S
+
+The internal amplifier produced intermittent crackling on the workshop rover. The [December voice take](experiments/local-voice/) used the Ugreen USB adapter and wired JBL GO 2. The steps below describe the I²S option.
 
 The rover's speaker is a MAX98357A I2S amplifier on the Jetson's 40-pin header, I2S2: BCLK on pin 12, LRCLK on pin 35, DIN on pin 40 (the Jetson's data out), 5 V and ground. The header has no function enabled by default; `sudo /opt/nvidia/jetson-io/config-by-function.py -o dt 1="i2s2"` writes a device-tree overlay and a boot entry for it, and the board reboots. Then the I2S2 controls of the `APE` sound card (`amixer -c APE controls | grep -i i2s2`): codec frame mode `i2s`, codec master mode `cbs-cfs`, playback bit format `16`, sample rate `44100`, playback channels `2`, kept across reboots with `sudo alsactl store`. As done on the Orin Nano devkit under JetPack 6; `paplay assets/sounds/hello_01.wav` is the test.
 
