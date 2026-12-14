@@ -37,5 +37,36 @@
     }
   },
   "step_sha256": "5976389c24138cb17c4bfa81896b140d3ffaa94be45d248f1c21fd4b187a34ba",
-  "fusion_includes_r2": false
+  "fusion_includes_r2": true,
+  "fusion_sha256": "ee774b5b001ccad1dcacd9f426242943bad26899d126f112731cb82d7a724902",
+  "fusion_roundtrip_check": {
+    "solids": 99,
+    "meshes": 10,
+    "unchanged_occurrences": 113,
+    "jaws": {
+      "NC90_Right_jaw_extended_rack": [
+        13502.415456162384,
+        [
+          266.8285,
+          -80.3313,
+          70.6773,
+          334.7479,
+          3.2435,
+          128.6774
+        ]
+      ],
+      "NC90_Left_jaw_extended_rack": [
+        13502.415456068617,
+        [
+          329.5987,
+          -38.964,
+          70.6774,
+          397.518,
+          44.6109,
+          128.6775
+        ]
+      ]
+    },
+    "round_trip": true
+  }
 }

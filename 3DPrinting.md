@@ -2,7 +2,7 @@
 
 **14 December 2026 · NC90 gripper jaws R2.** The R2 jaws reinforce the guides and add clearance on the original NC90 rails. The two STL filenames identify assembly positions. Print one of each, or print two copies of one file. H2S plate 15 or P1 / P2 plate 18 already includes both jaws. Print two identical jaws in PLA, one per side. Use 0.20 mm layers, six walls, six top and bottom layers, 50% gyroid, automatic tree supports and a 5 mm outer brim. The other parts keep their existing settings.
 
-[Download the R2 jaw kit](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/MOSS_NC90_Jaws_R2.zip) · The original Fusion archive still contains the earlier jaws. Use the updated full STEP for R2, or import the two positioned STEP files from the jaw kit in place of the old jaw bodies.
+[Download the R2 jaw kit](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/MOSS_NC90_Jaws_R2.zip) · The complete Fusion archive and STEP assembly both include the R2 jaws.
 
 Choose one hull, one upper cover, one computer carrier and one camera option. Print each shared STL in the **quantity shown**, rather than downloading a separate copy for every wheel or axle position. The catalogue has **73 listed STL files** across all options.
 
