@@ -1,6 +1,10 @@
 # 3D printing
 
-Choose one hull, one upper cover, one computer carrier and one camera option. Print each shared STL in the **quantity shown**, rather than downloading a separate copy for every wheel or axle position. The catalogue has **73 distinct STL files** across all options.
+**14 December 2026 · NC90 gripper jaws R2.** The R2 jaws reinforce the guides and add clearance on the original NC90 rails. The two STL filenames identify assembly positions. Print one of each, or print two copies of one file. H2S plate 15 or P1 / P2 plate 18 already includes both jaws. Print two identical jaws in PLA, one per side. Use 0.20 mm layers, six walls, six top and bottom layers, 50% gyroid, automatic tree supports and a 5 mm outer brim. The other parts keep their existing settings.
+
+[Download the R2 jaw kit](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/MOSS_NC90_Jaws_R2.zip) · The original Fusion archive still contains the earlier jaws. Use the updated full STEP for R2, or import the two positioned STEP files from the jaw kit in place of the old jaw bodies.
+
+Choose one hull, one upper cover, one computer carrier and one camera option. Print each shared STL in the **quantity shown**, rather than downloading a separate copy for every wheel or axle position. The catalogue has **73 listed STL files** across all options.
 
 With a one-piece hull and cover: **106 pieces for Pi + RealSense, 107 for Pi + Gemini, 108 for Jetson + RealSense, or 109 for Jetson + Gemini**. Each split option adds one piece.
 
@@ -17,7 +21,7 @@ Download **one** project and open it in Bambu Studio. The quantities, part orien
 
 The compact profile is published for P1S, P1P and P2S. Both projects include the two Jetson retaining tabs on the Jetson plate. The copies of shared spacers and wheels are already placed; do not multiply them again. Each plate uses one material.
 
-Standard 0.20 mm settings, 0.4 mm nozzle, **15% gyroid for all parts** and **automatic tree supports**. Keep the supplied orientations. For the split hull and cover, follow the epoxy and fastening steps in the assembly guide.
+Standard 0.20 mm settings, 0.4 mm nozzle, **15% gyroid by default and 50% for the two R2 jaws** and **automatic tree supports**. Keep the supplied orientations. For the split hull and cover, follow the epoxy and fastening steps in the assembly guide.
 
 [See every plate and its contents](https://www.showrobotics.ai/moss/build/print-plates.html).
 
@@ -27,7 +31,7 @@ Standard 0.20 mm settings, 0.4 mm nozzle, **15% gyroid for all parts** and **aut
 | PLA | Cover, bin, arm plate, arm and gripper body |
 | TPU95A | Tracks |
 
-Use the standard/default profile and **15% gyroid infill**. Enable **automatic tree supports** with the default support settings.
+Use **15% gyroid** except for the two R2 jaws. Enable **automatic tree supports** with the default support settings.
 
 The STL files are oriented for printing. The [visual catalogue](https://www.showrobotics.ai/moss/build/#print) shows the material and quantity for every part; the [CSV](docs/build/printed_parts.csv) gives the exact filenames.
 

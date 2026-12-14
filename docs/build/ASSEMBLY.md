@@ -371,11 +371,11 @@ All four tensioner sliders are the same printed part. Rotate each slider to matc
 | [NC90 Right side shield](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/NC90_Right_side_shield.stl) · PLA | 1 |
 | [NC90 Pinion](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/NC90_Pinion.stl) · PLA | 1 |
 | [NC90 Cable guide](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/NC90_Cable_guide.stl) · PLA | 1 |
-| [NC90 Right jaw extended rack](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/NC90_Right_jaw_extended_rack.stl) · PLA | 1 |
+| [NC90 Right jaw R2](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/NC90_Right_jaw_extended_rack.stl) · PLA | 1 |
 | [Gripper Camera Mount R30](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/Gripper_Camera_Mount_R30.stl) · PLA | 1 |
 | [NC90 Left side shield](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/NC90_Left_side_shield.stl) · PLA | 1 |
 | [NC90 Base extended rails](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/NC90_Base_extended_rails.stl) · PLA | 1 |
-| [NC90 Left jaw extended rack](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/NC90_Left_jaw_extended_rack.stl) · PLA | 1 |
+| [NC90 Left jaw R2](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/NC90_Left_jaw_extended_rack.stl) · PLA | 1 |
 | CF35-12 gripper servo | 1 |
 | Wrist USB camera for the R30 mount, 21 × 13.5 mm PCB hole pattern | 1 |
 | Kit screw: M3 × 6 cross-head ISO7045 | 11 |
@@ -385,7 +385,7 @@ All four tensioner sliders are the same printed part. Rotate each slider to matc
 | M3 hex nut, for wrist camera bracket | 2 |
 
 1. Fix the NC90 base to the wrist-roll horn with four M3 × 6 screws from the gripper kit. Check that the screws engage securely and the horn turns freely.
-2. Fit the gripper servo, its horn and pinion. Slide the widened jaws into the rails with both racks aligned on the pinion, then fit the side shields and cable guide with the remaining kit hardware.
+2. Fit the gripper servo and horn. Remove supports from the flat guides and the 45° bevel. With power disconnected and the pinion disengaged, check that each jaw slides freely along the full rail. Turn one jaw 180° for the opposite side. Engage both racks evenly before fitting the shields. Fit the cable guide with the remaining kit hardware.
 3. Fit the current camera mount. Retain the original gripper screw types.
 4. Fix the R30 camera bracket to the gripper with two M3 × 10 screws and two M3 nuts, without washers. Fix the matching camera PCB with four M2 × 6 screws.
 

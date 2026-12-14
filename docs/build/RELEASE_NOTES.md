@@ -1,5 +1,11 @@
 # MOSS R92 — mechanical changes
 
+## 14 December 2026 · NC90 gripper jaws R2
+
+The R2 jaws reinforce the guides and add clearance on the original NC90 rails. The two STL filenames identify assembly positions. Print one of each, or print two copies of one file. H2S plate 15 or P1 / P2 plate 18 already includes both jaws. Print two identical jaws in PLA, one per side. Use 0.20 mm layers, six walls, six top and bottom layers, 50% gyroid, automatic tree supports and a 5 mm outer brim. The other parts keep their existing settings.
+
+The original Fusion archive still contains the earlier jaws. Use the updated full STEP for R2, or import the two positioned STEP files from the jaw kit in place of the old jaw bodies.
+
 ## 9 November 2026 — Important Safety Update
 
 - Replaced the small main switch with a round KCD1-5-101EN, listed for 20 A at 12 V DC.
@@ -13,7 +19,7 @@
 - Added one GameSir Nova 2 Lite gamepad with its wireless USB receiver for manual driving.
 - Grouped all 38 spacers on one plate: H2S plate 5 or P1 / P2 plate 8. The profiles still contain 21 and 24 plates, respectively.
 - Consolidated the rotation-equivalent tensioner sliders into one `Tensioner_Slider` reference, quantity 4. Rotate the same part for its assembly position.
-- The archive now contains 73 distinct printable STL files, both Jetson retaining tabs and both 3MF projects. The number of physical parts per rover is unchanged.
+- The archive now contains 73 listed printable STL files, both Jetson retaining tabs and both 3MF projects. The number of physical parts per rover is unchanged.
 - Original part meshes and print orientations are retained. The revised layouts were checked in Bambu Studio; this packaging update does not claim new physical print tests.
 
 

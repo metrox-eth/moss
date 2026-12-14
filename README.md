@@ -9,6 +9,8 @@ MOSS is a small litter-picking rover you print and build yourself: a tracked bas
 
 **[Build guide](https://www.showrobotics.ai/moss/build/) · [Wiring](docs/build/WIRING.md) · [Print parts](https://www.showrobotics.ai/moss/build/#print) · [Bill of materials](BOM.md) · [Download CAD, STL & 3MF](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/MOSS_R92_Mechanical_20261109.zip) · [Software setup](Software.md)**
 
+**NC90 gripper update · 14 December 2026.** [Download the R2 jaw kit](https://github.com/metrox-eth/moss/releases/download/v0.6-r92/MOSS_NC90_Jaws_R2.zip) or use the updated full projects. H2S plate 15 or P1 / P2 plate 18 already includes both jaws. [See the revised clearances](docs/build/NC90-R2.md).
+
 ![MOSS picking up a can: approach, grasp, lift, drop in the bin](media/images/moss_v05_pickup.gif)
 
 **Latest demo · 5 December 2026.** MOSS followed six spoken commands on its Jetson, including a right turn and a half-metre drive. [Watch the 1 min 57 s take](https://x.com/metrox_eth/status/2129099856966721714) · [Commands and measurements](experiments/local-voice/)

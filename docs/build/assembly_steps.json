@@ -1150,7 +1150,7 @@
           "quantity": 1,
           "material": "PLA",
           "file": "STL/Common/NC90_Right_jaw_extended_rack.stl",
-          "display_name": "NC90 Right jaw extended rack",
+          "display_name": "NC90 Right jaw R2",
           "scope": "COMMON"
         },
         {
@@ -1182,7 +1182,7 @@
           "quantity": 1,
           "material": "PLA",
           "file": "STL/Common/NC90_Left_jaw_extended_rack.stl",
-          "display_name": "NC90 Left jaw extended rack",
+          "display_name": "NC90 Left jaw R2",
           "scope": "COMMON"
         }
       ],
@@ -1220,7 +1220,7 @@
       ],
       "actions": [
         "Fix the NC90 base to the wrist-roll horn with four M3 × 6 screws from the gripper kit. Check that the screws engage securely and the horn turns freely.",
-        "Fit the gripper servo, its horn and pinion. Slide the widened jaws into the rails with both racks aligned on the pinion, then fit the side shields and cable guide with the remaining kit hardware.",
+        "Fit the gripper servo and horn. Remove supports from the flat guides and the 45° bevel. With power disconnected and the pinion disengaged, check that each jaw slides freely along the full rail. Turn one jaw 180° for the opposite side. Engage both racks evenly before fitting the shields. Fit the cable guide with the remaining kit hardware.",
         "Fit the current camera mount. Retain the original gripper screw types.",
         "Fix the R30 camera bracket to the gripper with two M3 × 10 screws and two M3 nuts, without washers. Fix the matching camera PCB with four M2 × 6 screws."
       ],

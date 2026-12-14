@@ -1,11 +1,11 @@
 {
-  "release_date": "2026-11-09",
+  "release_date": "2026-12-14",
   "profiles": [
     {
       "name": "H2S",
       "file": "MOSS_V06_R92_H2S_Print_Plates.3mf",
       "url": "https://github.com/metrox-eth/moss/releases/download/v0.6-r92/MOSS_V06_R92_H2S_Print_Plates.3mf",
-      "sha256": "45e6372b5876c0d3e487f42c0035e825fff089c4dfe9b7140e5d10582020fb21",
+      "sha256": "f3301cc80ba0b7224bfc73c0fa1db9adf13a2f796fbf69a74f9e08a9ed96b7f0",
       "plate_count": 21,
       "common_plates": [
         1,
@@ -356,11 +356,23 @@
             },
             {
               "part_id": "NC90_Right_jaw_extended_rack",
-              "quantity": 1
+              "quantity": 1,
+              "revision": "R2",
+              "infill_percent": 50,
+              "walls": 6,
+              "top_shell_layers": 6,
+              "bottom_shell_layers": 6,
+              "brim": "outer 5 mm"
             },
             {
               "part_id": "NC90_Left_jaw_extended_rack",
-              "quantity": 1
+              "quantity": 1,
+              "revision": "R2",
+              "infill_percent": 50,
+              "walls": 6,
+              "top_shell_layers": 6,
+              "bottom_shell_layers": 6,
+              "brim": "outer 5 mm"
             },
             {
               "part_id": "Gripper_Camera_Mount_R30",
@@ -468,7 +480,7 @@
       "name": "P1 / P2",
       "file": "MOSS_V06_R92_256mm_Split_Print_Plates.3mf",
       "url": "https://github.com/metrox-eth/moss/releases/download/v0.6-r92/MOSS_V06_R92_256mm_Split_Print_Plates.3mf",
-      "sha256": "f071f41f360a0beb34bbc40dbbb0a71740aade128285c11869c4f4911570c7c1",
+      "sha256": "3d01af5ef93f13ff546f3bc46ad7b4ce7d7ad21cbe35d3e4ae0180c04ffc2a69",
       "plate_count": 24,
       "common_plates": [
         1,
@@ -851,11 +863,23 @@
             },
             {
               "part_id": "NC90_Right_jaw_extended_rack",
-              "quantity": 1
+              "quantity": 1,
+              "revision": "R2",
+              "infill_percent": 50,
+              "walls": 6,
+              "top_shell_layers": 6,
+              "bottom_shell_layers": 6,
+              "brim": "outer 5 mm"
             },
             {
               "part_id": "NC90_Left_jaw_extended_rack",
-              "quantity": 1
+              "quantity": 1,
+              "revision": "R2",
+              "infill_percent": 50,
+              "walls": 6,
+              "top_shell_layers": 6,
+              "bottom_shell_layers": 6,
+              "brim": "outer 5 mm"
             },
             {
               "part_id": "Gripper_Camera_Mount_R30",

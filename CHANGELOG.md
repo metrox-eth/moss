@@ -2,6 +2,7 @@
 
 Hardware revisions, software changes and dated experiments on MOSS.
 
+- **14 December 2026 — [NC90 R2](docs/build/NC90-R2.md).** Updated both jaws in the printable STLs, STEP assembly and both 3MF projects. H2S plate 15 or P1 / P2 plate 18 already includes both jaws.
 - **5 December 2026 — onboard voice control.** Kroko, RAON-1 Nano, DimOS and KittenTTS 2 Nano ran on the Jetson for a six-command workshop take. The LiDAR measured an 89.3° right turn and 49.5 cm forward. The arm finished in its ready pose. [Recording and measured results](experiments/local-voice/)
 - **1 December 2026 — paper grasp and replay.** With operator coaching, the arm grasped and lifted crumpled paper using its 90 mm gripper. Delivery to the bin remained unconfirmed for this trial. The workshop recording tools pair front RGB/depth and wrist RGB with timestamped control observations for replay. [Pickup footage](https://x.com/metrox_eth/status/2127731262060474734)
 - **26 November 2026 — VR litter collection.** Driving and manipulation with two VR controllers put a box, a piece of paper and a can into the bin in one continuous take. [Video](https://x.com/metrox_eth/status/2125940119056355749)

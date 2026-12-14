@@ -1,0 +1,41 @@
+{
+  "revision": "NC90 R2",
+  "date": "2026-12-14",
+  "checked_step_solids": 99,
+  "geometry": {
+    "NC90_Left_jaw_extended_rack": {
+      "stl_sha256": "dc9ff92004df75c7293d79f93d4258a0a0806519c3bffe25a3c18af3d9c105e9",
+      "triangles": 1252,
+      "closed": true,
+      "brep_volume_mm3": 13502.415456,
+      "registration_residual_mm": 9.892339095803893e-12
+    },
+    "NC90_Right_jaw_extended_rack": {
+      "stl_sha256": "d6f1c9f920e373ac8a1f5a4c1d96049c4b2a119ef861c0d486a0c4bbf619dbc9",
+      "triangles": 1252,
+      "closed": true,
+      "brep_volume_mm3": 13502.415456,
+      "registration_residual_mm": 1.035161031624289e-11
+    }
+  },
+  "plates": {
+    "H2S": {
+      "number": 15,
+      "copies": 2,
+      "parts_on_plate": 8,
+      "slicer_return_code": 0,
+      "warnings": [],
+      "sha256": "f3301cc80ba0b7224bfc73c0fa1db9adf13a2f796fbf69a74f9e08a9ed96b7f0"
+    },
+    "256": {
+      "number": 18,
+      "copies": 2,
+      "parts_on_plate": 8,
+      "slicer_return_code": 0,
+      "warnings": [],
+      "sha256": "3d01af5ef93f13ff546f3bc46ad7b4ce7d7ad21cbe35d3e4ae0180c04ffc2a69"
+    }
+  },
+  "step_sha256": "5976389c24138cb17c4bfa81896b140d3ffaa94be45d248f1c21fd4b187a34ba",
+  "fusion_includes_r2": false
+}

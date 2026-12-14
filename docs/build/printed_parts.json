@@ -11,7 +11,23 @@
     "infill_percent": 15,
     "infill_pattern": "gyroid",
     "print_duration_displayed": false,
-    "printer_model_displayed": false
+    "printer_model_displayed": false,
+    "overrides": {
+      "NC90_Left_jaw_extended_rack": {
+        "wall_loops": 6,
+        "top_shell_layers": 6,
+        "bottom_shell_layers": 6,
+        "infill_percent": 50,
+        "brim": "outer 5 mm"
+      },
+      "NC90_Right_jaw_extended_rack": {
+        "wall_loops": 6,
+        "top_shell_layers": 6,
+        "bottom_shell_layers": 6,
+        "infill_percent": 50,
+        "brim": "outer 5 mm"
+      }
+    }
   },
   "parts": [
     {
@@ -1216,20 +1232,20 @@
     {
       "part_id": "NC90_Right_jaw_extended_rack",
       "file": "STL/Common/NC90_Right_jaw_extended_rack.stl",
-      "revision": "Retained geometry",
+      "revision": "R2",
       "material": "PLA",
       "quantity": 1,
       "scope": "COMMON",
       "group_id": "15",
-      "orientation": "Existing print contact face retained",
-      "infill_percent": 15,
+      "orientation": "Print as supplied. Rotate one jaw 180 degrees for assembly.",
+      "infill_percent": 50,
       "infill_pattern": "gyroid",
-      "profile": "standard/default",
-      "sha256": "e9be4ff4921b503968d1bebd5dcedda75220b9726f89fc03b202620eb229d0a1",
+      "profile": "R2 / 6 walls / 6 top and bottom / outer brim 5 mm",
+      "sha256": "d6f1c9f920e373ac8a1f5a4c1d96049c4b2a119ef861c0d486a0c4bbf619dbc9",
       "legacy_part_ids": [
         "NC90_Right_jaw_extended_rack"
       ],
-      "display_name": "NC90 Right jaw extended rack",
+      "display_name": "NC90 Right jaw R2",
       "image_part_id": "NC90_Right_jaw_extended_rack"
     },
     {
@@ -1292,20 +1308,20 @@
     {
       "part_id": "NC90_Left_jaw_extended_rack",
       "file": "STL/Common/NC90_Left_jaw_extended_rack.stl",
-      "revision": "Retained geometry",
+      "revision": "R2",
       "material": "PLA",
       "quantity": 1,
       "scope": "COMMON",
       "group_id": "15",
-      "orientation": "Existing print contact face retained",
-      "infill_percent": 15,
+      "orientation": "Print as supplied. Rotate one jaw 180 degrees for assembly.",
+      "infill_percent": 50,
       "infill_pattern": "gyroid",
-      "profile": "standard/default",
-      "sha256": "ce6cb5e53bf08f7d09371769ce6ae494def14caf3c044b87c84e2d06fd848da9",
+      "profile": "R2 / 6 walls / 6 top and bottom / outer brim 5 mm",
+      "sha256": "dc9ff92004df75c7293d79f93d4258a0a0806519c3bffe25a3c18af3d9c105e9",
       "legacy_part_ids": [
         "NC90_Left_jaw_extended_rack"
       ],
-      "display_name": "NC90 Left jaw extended rack",
+      "display_name": "NC90 Left jaw R2",
       "image_part_id": "NC90_Left_jaw_extended_rack"
     },
     {
@@ -1618,7 +1634,7 @@
   ],
   "release": "R92 / 2026-10-16",
   "distinct_part_count": 73,
-  "catalogue_updated": "2026-11-09",
+  "catalogue_updated": "2026-12-14",
   "legacy_archive": "MOSS_R92_Mechanical_20261016.zip",
-  "archive_note": "Updated hull openings for the 20 mm round main switch and 11 mm rear charging socket. Both prepared 3MF projects are included. Shared parts have one reference and a total print quantity; print four Tensioner_Slider parts."
+  "archive_note": "Updated hull openings for the 20 mm round main switch and 11 mm rear charging socket. Both prepared 3MF projects are included. Shared parts have one reference and a total print quantity; print four Tensioner_Slider parts. NC90 R2: print one of each jaw, two total. Both now share the same geometry."
 }
