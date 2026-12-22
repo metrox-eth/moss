@@ -81,15 +81,13 @@ I pick up litter by hand on my walks. MOSS is the robot I want next to me doing 
 
 ## Friends
 
-OpenAI (Codex Physical Builds), [Dimensional](https://x.com/dimensionalos) (dimOS), [NormaCore](https://x.com/norma_core_dev) (gripper), [Tnkr](https://x.com/tnkrdotai) (kits and guide), [Dirac Robotics](https://x.com/diracrobotics) (calibrated simulation), [microduck-lab](https://github.com/jonathanhawkins/microduck-lab) (reinforcement learning). We help each other. [Meet the MOSS collaborators](hardware/electronics/moss-core-v0.7/harness/media/FAMILY.jpg).
+OpenAI (Codex Physical Builds), [Dimensional](https://x.com/dimensionalos) (dimOS), [NormaCore](https://x.com/norma_core_dev) (gripper), [Tnkr](https://x.com/tnkrdotai) (kits and guide), [Dirac Robotics](https://x.com/diracrobotics) (calibrated simulation), [microduck-lab](https://github.com/jonathanhawkins/microduck-lab) (reinforcement learning), [Snapmaker](https://www.snapmaker.com/) (hardware sponsor: U1 and filament). We help each other. [Meet the MOSS collaborators](hardware/electronics/moss-core-v0.7/harness/media/FAMILY.jpg).
 
 ## Supporters
 
-**Ben**: Thank you for supporting MOSS and helping keep the project moving.
+[Richard Burton](https://x.com/Ricburton) started out helping us buy filament. His latest contribution means we can keep the workshop running and spend another month or two building MOSS. Thank you, Richard.
 
-**[Snapmaker](https://www.snapmaker.com/)**: Hardware sponsor supporting MOSS with a Snapmaker U1 and filament.
-
-[Richard Burton](https://github.com/ricburton) started out helping us buy filament. His latest contribution means we can keep the workshop running and spend another month or two building MOSS. Thank you, Richard.
+**[Ben Syne](https://x.com/BenSyne)**: Thank you for supporting MOSS and helping keep the project moving.
 
 You can support MOSS through [GitHub Sponsors](https://github.com/sponsors/metrox-eth).
 
