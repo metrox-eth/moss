@@ -81,7 +81,7 @@ I pick up litter by hand on my walks. MOSS is the robot I want next to me doing 
 
 ## Friends
 
-OpenAI (Codex Physical Builds), [Dimensional](https://x.com/dimensionalos) (dimOS), [NormaCore](https://x.com/norma_core_dev) (gripper), [Tnkr](https://x.com/tnkrdotai) (kits and guide), [Dirac Robotics](https://x.com/diracrobotics) (calibrated simulation), [microduck-lab](https://github.com/jonathanhawkins/microduck-lab) (reinforcement learning), [Snapmaker](https://www.snapmaker.com/) (hardware sponsor: U1 and filament). We help each other. [Meet the MOSS collaborators](hardware/electronics/moss-core-v0.7/harness/media/FAMILY.jpg).
+OpenAI (Codex Physical Builds), [Dimensional](https://x.com/dimensionalos) (dimOS), [NormaCore](https://x.com/norma_core_dev) (gripper), [Tnkr](https://x.com/tnkrdotai) (kits and guide), [Dirac Robotics](https://x.com/diracrobotics) (calibrated simulation), [microduck-lab](https://github.com/jonathanhawkins/microduck-lab) (reinforcement learning), [Snapmaker](https://www.snapmaker.com/). We help each other. [Meet the MOSS collaborators](hardware/electronics/moss-core-v0.7/harness/media/FAMILY.jpg).
 
 ## Supporters
 
